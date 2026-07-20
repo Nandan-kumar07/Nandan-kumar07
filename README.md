@@ -1,14 +1,14 @@
 # 💫 Hi 👋, I'm Nandan Kumar V
 **A passionate Full stack developer ||**
 
-Email Me 👉 ✉️ **tarunbhuvan62@gmail.com** For Collaboration/Project or Anything Else. 😊😊
+Email Me 👉 ✉️ **nandangowdav25@gmail.com** For Collaboration/Project or Anything Else. 😊😊
 
 - 🔭 **I’m currently working on:** Ecolearn:Ai based learning platform 
 - 🌱 **I’m currently learning:** DSA
-- 📫 **How to reach me:** tarunbhuvan62@gmail.com
+- 📫 **How to reach me:** nandangowdav25@gmail.com
 - ⚡ **Fun fact:** I Love Tech and Tech Love Me
 ## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/nandan-gowda777) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:tarunbhuvan62@gmail.com) 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/nandan-gowda777) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:nandangowdav25@gmail.com) 
 
 
 <!-- Snake Game Repo View -->
